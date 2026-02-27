@@ -5,5 +5,6 @@ public class UC1 {
         System.out.println("OOPS");
         System.out.println("OOPS");
         System.out.println("OOPS");
+        System.out.println("OOPS");
     }
 }
